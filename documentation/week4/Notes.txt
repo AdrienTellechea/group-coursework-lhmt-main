@@ -1,0 +1,12 @@
+Here you can find what the group and each member of the group did during the week 4
+
+- The group:
+Discussion about the project with the group to clarify what we want to do, to create, what question can be asked and so on.
+
+- Quentin porry
+Data processing migration in one notebook to have a global vision of the 3 datasets in only one notebook.
+Further data processing for the merged hapiness dataset.
+
+- Michel
+I finished fusing the happiness datasets and clean it up.
+I also marked comments about some data missing for some years.

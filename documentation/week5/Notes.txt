@@ -1,0 +1,5 @@
+## TO DO
+Python tutorials.
+Data processing for more information.
+Data/attributes visualization to well know the data.
+Data/attributes visualization to know which attributes have an impact on the happiness.

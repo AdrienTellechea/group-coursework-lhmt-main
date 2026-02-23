@@ -1,0 +1,5 @@
+Michel :
+We choose to work on happiness after debating about which subject we should work with.
+I analysed which informations are available into those datasets.
+I noted that some datas are not usable raw, for example, happiness datasets are divided in 5
+files and some column have different names to represent the same data.

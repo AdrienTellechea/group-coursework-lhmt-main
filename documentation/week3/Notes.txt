@@ -1,0 +1,3 @@
+Michel :
+I started to fuse all happiness datasets. I also started to regroup column with different names
+that represent the same data.
